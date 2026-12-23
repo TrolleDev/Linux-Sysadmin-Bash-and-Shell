@@ -1,0 +1,12 @@
+# /etc/systemd/system/encrypted-backup.timer
+[Unit]
+Description=Lanza la copia cifrada cada noche
+
+[Timer]
+OnCalendar=*-*-* 03:00:00
+RandomizedDelaySec=15m
+# Si el equipo estaba apagado a esa hora, la hace al arrancar.
+Persistent=true
+
+[Install]
+WantedBy=timers.target

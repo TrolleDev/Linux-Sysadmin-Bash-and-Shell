@@ -1,0 +1,12 @@
+# /etc/systemd/system/encrypted-backup.service
+[Unit]
+Description=Copia cifrada con Duplicity
+Wants=network-online.target
+After=network-online.target
+
+[Service]
+Type=oneshot
+Environment=HOME=/root
+ExecStart=/usr/local/sbin/backup.sh /etc/encrypted-backup.env
+Nice=10
+IOSchedulingClass=idle
