@@ -1,0 +1,6 @@
+# Configuración real y secretos: solo se publican los .example
+*.env
+*.key
+*.pem
+*.gpg
+*.log
