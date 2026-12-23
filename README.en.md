@@ -49,7 +49,7 @@ make test-backups   # needs duplicity, python3-paramiko and openssh-server
 make test-raid      # needs root, mdadm, lvm2 and a kernel with RAID 1
 ```
 
-The tests use temporary containers, network namespaces and virtual disks. They do not change your machine's configuration.
+The tests use temporary containers, network namespaces and virtual disks. They do not change your machine's configuration. GitHub Actions runs all four labs on every change.
 
 ## From class exercise to something maintainable
 

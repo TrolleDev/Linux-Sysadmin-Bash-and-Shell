@@ -47,7 +47,7 @@ make test-backups   # necesita duplicity, python3-paramiko y openssh-server
 make test-raid      # necesita root, mdadm, lvm2 y un kernel con RAID 1
 ```
 
-Las pruebas trabajan con contenedores, espacios de red y discos virtuales temporales. No cambian la configuración de tu equipo.
+Las pruebas trabajan con contenedores, espacios de red y discos virtuales temporales. No cambian la configuración de tu equipo. GitHub Actions ejecuta los cuatro laboratorios en cada cambio.
 
 ## De práctica a algo mantenible
 
