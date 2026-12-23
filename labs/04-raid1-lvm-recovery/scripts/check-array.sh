@@ -16,7 +16,9 @@ for md in /sys/block/md*/md; do
 
     if [ "$degraded" -eq 0 ]; then
         code=0 text="correcto"
-    elif [ "$action" = recover ]; then
+    # Tras una avería, el kernel dice "recover" un instante aunque no haya disco
+    # de repuesto. Solo se está reconstruyendo si hay uno que aún no está al día.
+    elif [ "$action" = recover ] && grep -qs spare "$md"/dev-*/state; then
         code=1 text="reconstruyendo ($(cat "$md/sync_completed") sectores)"
     else
         code=2 text="DEGRADADO: faltan $degraded discos"
