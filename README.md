@@ -1,6 +1,6 @@
 <div align="center">
 
-# 🐧 Linux SysAdmin Infrastructure in Bash
+# 🐧 Linux SysAdmin Infrastructure in Bash and Shell
 
 **Cuatro laboratorios de infraestructura Linux, automatizados en Bash y probados contra servicios reales**
 
