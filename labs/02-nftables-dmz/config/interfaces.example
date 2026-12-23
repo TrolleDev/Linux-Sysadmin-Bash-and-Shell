@@ -1,0 +1,17 @@
+# /etc/network/interfaces del router Debian
+auto lo
+iface lo inet loopback
+
+# WAN
+allow-hotplug enp0s3
+iface enp0s3 inet dhcp
+
+# LAN
+auto enp0s8
+iface enp0s8 inet static
+    address 192.168.30.12/24
+
+# DMZ
+auto enp0s9
+iface enp0s9 inet static
+    address 192.168.31.1/24
